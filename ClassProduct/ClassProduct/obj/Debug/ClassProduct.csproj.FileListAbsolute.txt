@@ -1,0 +1,8 @@
+D:\source\repos\ClassProduct\ClassProduct\bin\Debug\ClassProduct.exe.config
+D:\source\repos\ClassProduct\ClassProduct\bin\Debug\ClassProduct.exe
+D:\source\repos\ClassProduct\ClassProduct\bin\Debug\ClassProduct.pdb
+D:\source\repos\ClassProduct\ClassProduct\obj\Debug\ClassProduct.csproj.AssemblyReference.cache
+D:\source\repos\ClassProduct\ClassProduct\obj\Debug\ClassProduct.csproj.CoreCompileInputs.cache
+D:\source\repos\ClassProduct\ClassProduct\obj\Debug\ClassProduct.exe
+D:\source\repos\ClassProduct\ClassProduct\obj\Debug\ClassProduct.pdb
+D:\source\repos\ClassProduct\ClassProduct\obj\Debug\ClassProduct.exe.config

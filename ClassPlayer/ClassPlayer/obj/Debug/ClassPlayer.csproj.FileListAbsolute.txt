@@ -1,0 +1,8 @@
+D:\source\repos\ClassPlayer\ClassPlayer\obj\Debug\ClassPlayer.csproj.AssemblyReference.cache
+D:\source\repos\ClassPlayer\ClassPlayer\obj\Debug\ClassPlayer.csproj.CoreCompileInputs.cache
+D:\source\repos\ClassPlayer\ClassPlayer\bin\Debug\ClassPlayer.exe.config
+D:\source\repos\ClassPlayer\ClassPlayer\bin\Debug\ClassPlayer.exe
+D:\source\repos\ClassPlayer\ClassPlayer\bin\Debug\ClassPlayer.pdb
+D:\source\repos\ClassPlayer\ClassPlayer\obj\Debug\ClassPlayer.exe
+D:\source\repos\ClassPlayer\ClassPlayer\obj\Debug\ClassPlayer.pdb
+D:\source\repos\ClassPlayer\ClassPlayer\obj\Debug\ClassPlayer.exe.config

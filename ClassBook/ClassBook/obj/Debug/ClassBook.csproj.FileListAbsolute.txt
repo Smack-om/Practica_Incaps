@@ -1,0 +1,8 @@
+D:\source\repos\ClassBook\ClassBook\obj\Debug\ClassBook.csproj.AssemblyReference.cache
+D:\source\repos\ClassBook\ClassBook\obj\Debug\ClassBook.csproj.CoreCompileInputs.cache
+D:\source\repos\ClassBook\ClassBook\bin\Debug\ClassBook.exe.config
+D:\source\repos\ClassBook\ClassBook\bin\Debug\ClassBook.exe
+D:\source\repos\ClassBook\ClassBook\bin\Debug\ClassBook.pdb
+D:\source\repos\ClassBook\ClassBook\obj\Debug\ClassBook.exe
+D:\source\repos\ClassBook\ClassBook\obj\Debug\ClassBook.pdb
+D:\source\repos\ClassBook\ClassBook\obj\Debug\ClassBook.exe.config

@@ -1,0 +1,8 @@
+D:\source\repos\ClassPhone\ClassPhone\bin\Debug\ClassPhone.exe.config
+D:\source\repos\ClassPhone\ClassPhone\bin\Debug\ClassPhone.exe
+D:\source\repos\ClassPhone\ClassPhone\bin\Debug\ClassPhone.pdb
+D:\source\repos\ClassPhone\ClassPhone\obj\Debug\ClassPhone.csproj.AssemblyReference.cache
+D:\source\repos\ClassPhone\ClassPhone\obj\Debug\ClassPhone.csproj.CoreCompileInputs.cache
+D:\source\repos\ClassPhone\ClassPhone\obj\Debug\ClassPhone.exe
+D:\source\repos\ClassPhone\ClassPhone\obj\Debug\ClassPhone.pdb
+D:\source\repos\ClassPhone\ClassPhone\obj\Debug\ClassPhone.exe.config

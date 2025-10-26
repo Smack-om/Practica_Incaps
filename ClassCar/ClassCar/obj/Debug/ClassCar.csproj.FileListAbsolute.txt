@@ -1,0 +1,8 @@
+D:\source\repos\ClassCar\ClassCar\bin\Debug\ClassCar.exe.config
+D:\source\repos\ClassCar\ClassCar\bin\Debug\ClassCar.exe
+D:\source\repos\ClassCar\ClassCar\bin\Debug\ClassCar.pdb
+D:\source\repos\ClassCar\ClassCar\obj\Debug\ClassCar.csproj.AssemblyReference.cache
+D:\source\repos\ClassCar\ClassCar\obj\Debug\ClassCar.csproj.CoreCompileInputs.cache
+D:\source\repos\ClassCar\ClassCar\obj\Debug\ClassCar.exe
+D:\source\repos\ClassCar\ClassCar\obj\Debug\ClassCar.pdb
+D:\source\repos\ClassCar\ClassCar\obj\Debug\ClassCar.exe.config
